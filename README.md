@@ -1,6 +1,6 @@
 # Cobrinha Coral
 
-[**Jogar Cobrinha Coral no navegador →**](https://caiomoreirapsicanalista-debug.github.io/cobrinha-coral/)
+[**Jogar Cobrinha Coral no navegador →**](https://studio-lobo-branco.github.io/cobrinhacoral/)
 
 A cobrinha dos celulares dos anos 2000 ganhou as cores do Santa Cruz. Na tela de um computador daquela época, guie a cobra-coral pelos tabuleiros, alcance os pequenos leões e tente superar seu recorde.
 
